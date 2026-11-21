@@ -1,9 +1,9 @@
 {
-  "version": "v12.0.34",
+  "version": "v12.0.37",
   "installer": {
-    "version": "v12.0.30",
+    "version": "v12.0.37",
     "code": 100,
-    "path": "downloads/rogue-survivor-12.0.30-code100.apk",
-    "sha256": "8eca0d76094ee218c8e94541007b06fe995b170854894f283f71290bf1f64706"
+    "path": "downloads/rogue-survivor-12.0.37-code100.apk",
+    "sha256": "236bf053aac65179fd6d8e3be99b9f1a70b98b78f652b773fb372db27091881f"
   }
 }
